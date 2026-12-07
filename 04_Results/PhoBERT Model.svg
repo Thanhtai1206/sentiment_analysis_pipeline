@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 659.163 1424.6" width="659.163" height="1424.6" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="DATA" data-label="1. Chuẩn bị Dữ liệu Đồng bộ">
+  <rect x="40" y="40" width="579.163" height="266.70000000000005" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="40" width="579.163" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1. Chuẩn bị Dữ liệu Đồng bộ</text>
+</g>
+<g class="subgraph" data-id="TRAIN" data-label="2. Huấn luyện Fine-tuning PhoBERT">
+  <rect x="151.07550000000006" y="366.70000000000005" width="402.2129999999999" height="436.5" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="151.07550000000006" y="366.70000000000005" width="402.2129999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="163.07550000000006" y="380.70000000000005" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">2. Huấn luyện Fine-tuning PhoBERT</text>
+</g>
+<g class="subgraph" data-id="EVAL" data-label="3. Hậu xử lý &amp; Nghiệm thu (Zero Data Leakage)">
+  <rect x="155.5215000000001" y="863.2" width="393.32099999999986" height="521.4" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="155.5215000000001" y="863.2" width="393.32099999999986" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="167.5215000000001" y="877.2" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">3. Hậu xử lý &amp; Nghiệm thu (Zero Data Leakage)</text>
+</g>
+<polyline class="edge" data-from="DL" data-to="M" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,290.70000000000005 352.182,410.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CKPT" data-to="VAL_INF" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,787.2 352.182,907.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="T1" data-to="CL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="532.5409999999999,120.9 532.5409999999999,144.9 352.18199999999996,144.9 352.18199999999996,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="V1" data-to="CL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.1819999999999,120.9 352.1819999999999,144.9 352.18199999999996,144.9 352.18199999999996,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TE1" data-to="CL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="149.22249999999997,120.9 149.22249999999997,144.9 352.18199999999996,144.9 352.18199999999996,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CL" data-to="DL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,205.8 352.182,253.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="M" data-to="L" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,447.6 352.182,495.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="L" data-to="OPT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,532.5 352.182,580.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="OPT" data-to="VL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,617.4000000000001 352.182,665.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="VL" data-to="CKPT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,702.3000000000001 352.182,750.3000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="VAL_INF" data-to="GRID" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,944.1 352.182,992.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="GRID" data-to="TH" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,1029 352.182,1077" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TH" data-to="TEST_INF" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,1113.9 352.182,1161.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TEST_INF" data-to="RES" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,1198.8000000000002 352.182,1246.8000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RES" data-to="APP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="352.182,1283.7 352.182,1331.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="T1" data-label="Train (11,426 mẫu)" data-shape="rectangle">
+  <rect x="461.919" y="84" width="141.244" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="532.5409999999999" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Train (11,426 mẫu)</text>
+</g>
+<g class="node" data-id="CL" data-label="clean_text + PhobertTokenizer (max_length=256)" data-shape="rectangle">
+  <rect x="187.08249999999998" y="168.9" width="330.19899999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.18199999999996" y="187.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">clean_text + PhobertTokenizer (max_length=256)</text>
+</g>
+<g class="node" data-id="V1" data-label="Validation (1,583 mẫu)" data-shape="rectangle">
+  <rect x="270.44499999999994" y="84" width="163.474" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.1819999999999" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Validation (1,583 mẫu)</text>
+</g>
+<g class="node" data-id="TE1" data-label="Test (3,166 mẫu - Unseen)" data-shape="rectangle">
+  <rect x="56" y="84" width="186.44499999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="149.22249999999997" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Test (3,166 mẫu - Unseen)</text>
+</g>
+<g class="node" data-id="DL" data-label="PyTorch SentimentDataset &amp; DataLoader (Batch 32/16)" data-shape="rectangle">
+  <rect x="174.115" y="253.8" width="356.1339999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.18199999999996" y="272.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">PyTorch SentimentDataset &amp; DataLoader (Batch 32/16)</text>
+</g>
+<g class="node" data-id="M" data-label="vinai/phobert-base (Sequence Classification - 3 lớp)" data-shape="rectangle">
+  <rect x="182.2660000000001" y="410.70000000000005" width="339.8319999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.182" y="429.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">vinai/phobert-base (Sequence Classification - 3 lớp)</text>
+</g>
+<g class="node" data-id="L" data-label="Weighted CrossEntropyLoss (Inverse Class Weights)" data-shape="rectangle">
+  <rect x="174.85600000000005" y="495.6" width="354.65199999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.182" y="514.0500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Weighted CrossEntropyLoss (Inverse Class Weights)</text>
+</g>
+<g class="node" data-id="OPT" data-label="AdamW (lr=1e-5) + Linear Warmup + Gradient Clipping (1.0)" data-shape="rectangle">
+  <rect x="167.07550000000006" y="580.5" width="370.2129999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.182" y="598.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">AdamW (lr=1e-5) + Linear Warmup + Gradient Clipping (1.0)</text>
+</g>
+<g class="node" data-id="VL" data-label="Giám sát Train Loss vs Validation Loss (5 Epochs)" data-shape="rectangle">
+  <rect x="185.23000000000005" y="665.4000000000001" width="333.90399999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.182" y="683.8500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Giám sát Train Loss vs Validation Loss (5 Epochs)</text>
+</g>
+<g class="node" data-id="CKPT" data-label="Lưu Checkpoint (model.safetensors + config.json)" data-shape="rectangle">
+  <rect x="188.19400000000005" y="750.3000000000001" width="327.97599999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.182" y="768.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Lưu Checkpoint (model.safetensors + config.json)</text>
+</g>
+<g class="node" data-id="VAL_INF" data-label="Suy luận trên tập Validation -&gt; Softmax" data-shape="rectangle">
+  <rect x="221.90950000000007" y="907.2" width="260.5449999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.182" y="925.6500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Suy luận trên tập Validation -&gt; Softmax</text>
+</g>
+<g class="node" data-id="GRID" data-label="Grid Search (0.18 -&gt; 0.50) tối đa hóa Macro-F1" data-shape="rectangle">
+  <rect x="202.64350000000002" y="992.1" width="299.077" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.182" y="1010.5500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Grid Search (0.18 -&gt; 0.50) tối đa hóa Macro-F1</text>
+</g>
+<g class="node" data-id="TH" data-label="Chốt ngưỡng tối ưu: threshold = 0.49" data-shape="rectangle">
+  <rect x="228.949" y="1077" width="246.466" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.182" y="1095.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Chốt ngưỡng tối ưu: threshold = 0.49</text>
+</g>
+<g class="node" data-id="TEST_INF" data-label="Áp dụng ngưỡng 0.49 lên tập Test độc lập" data-shape="rectangle">
+  <rect x="214.12900000000005" y="1161.9" width="276.10599999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.182" y="1180.3500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Áp dụng ngưỡng 0.49 lên tập Test độc lập</text>
+</g>
+<g class="node" data-id="RES" data-label="Kết quả: Acc 92.26% | Macro-F1 80.85% | F1 Lớp 1: 53.78%" data-shape="rectangle">
+  <rect x="171.5215000000001" y="1246.8000000000002" width="361.32099999999986" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.182" y="1265.2500000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Kết quả: Acc 92.26% | Macro-F1 80.85% | F1 Lớp 1: 53.78%</text>
+</g>
+<g class="node" data-id="APP" data-label="Error Analysis &amp; Demo Gradio UI (predict.py)" data-shape="rectangle">
+  <rect x="202.27300000000005" y="1331.7" width="299.8179999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="352.182" y="1350.15" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Error Analysis &amp; Demo Gradio UI (predict.py)</text>
+</g>
+</svg>

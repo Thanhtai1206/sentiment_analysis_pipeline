@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 539.133 1396.6830000000002" width="539.133" height="1396.6830000000002" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,76.9 269.5665,124.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B" data-to="B1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,161.8 269.5665,209.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B1" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,246.70000000000002 269.5665,294.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="C1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,331.6 269.5665,379.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C1" data-to="C2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,416.5 269.5665,464.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C2" data-to="C3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,501.4 269.5665,549.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C3" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,586.3 269.5665,634.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,932.183 269.5665,980.1829999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="E" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,1017.0829999999999 269.5665,1065.0829999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="F" data-to="G" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,1101.983 269.5665,1149.983" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="G" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,1186.883 269.5665,1234.883" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="H" data-to="I" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.5665,1271.7830000000001 269.5665,1319.7830000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="A" data-label="Dữ liệu UIT-VSFC (Train / Validation / Test)" data-shape="rectangle">
+  <rect x="126.32650000000004" y="40" width="286.4799999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Dữ liệu UIT-VSFC (Train / Validation / Test)</text>
+</g>
+<g class="node" data-id="B" data-label="Giai đoạn 1: EDA &amp; Tiền xử lý" data-shape="rectangle">
+  <rect x="168.934" y="124.9" width="201.265" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="143.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Giai đoạn 1: EDA &amp; Tiền xử lý</text>
+</g>
+<g class="node" data-id="B1" data-label="Phát hiện mất cân bằng nặng (Lớp Trung tính chỉ 4.3%)" data-shape="rectangle">
+  <rect x="90.01749999999998" y="209.8" width="359.098" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="228.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Phát hiện mất cân bằng nặng (Lớp Trung tính chỉ 4.3%)</text>
+</g>
+<g class="node" data-id="C" data-label="Giai đoạn 2: Machine Learning truyền thống" data-shape="rectangle">
+  <rect x="122.251" y="294.70000000000005" width="294.631" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="313.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Giai đoạn 2: Machine Learning truyền thống</text>
+</g>
+<g class="node" data-id="C1" data-label="Baseline: TF-IDF + LinearSVC (Acc 89.1%, Lớp 1: 28/167)" data-shape="rectangle">
+  <rect x="89.27650000000008" y="379.6" width="360.5799999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="398.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Baseline: TF-IDF + LinearSVC (Acc 89.1%, Lớp 1: 28/167)</text>
+</g>
+<g class="node" data-id="C2" data-label="Xử lý Imbalance: Class Weight / ROS / SMOTE + LogReg" data-shape="rectangle">
+  <rect x="88.53550000000001" y="464.5" width="362.06199999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="482.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Xử lý Imbalance: Class Weight / ROS / SMOTE + LogReg</text>
+</g>
+<g class="node" data-id="C3" data-label="So sánh Tách từ: Không tách từ vs Underthesea vs VnCoreNLP (~85.7%)" data-shape="rectangle">
+  <rect x="40" y="549.4" width="459.133" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="567.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">So sánh Tách từ: Không tách từ vs Underthesea vs VnCoreNLP (~85.7%)</text>
+</g>
+<g class="node" data-id="D" data-label="TF-IDF chạm trần (không hiểu ngữ cảnh)" data-shape="diamond">
+  <polygon points="269.5665,634.3 418.50800000000004,783.2415 269.5665,932.183 120.62500000000003,783.2415" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="783.2415" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">TF-IDF chạm trần (không hiểu ngữ cảnh)</text>
+</g>
+<g class="node" data-id="E" data-label="Giai đoạn 3: Thử nghiệm ViSoBERT (Acc 91.47%, Lớp 1: 69/167)" data-shape="rectangle">
+  <rect x="73.34500000000008" y="980.1829999999999" width="392.4429999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="998.6329999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Giai đoạn 3: Thử nghiệm ViSoBERT (Acc 91.47%, Lớp 1: 69/167)</text>
+</g>
+<g class="node" data-id="F" data-label="Giai đoạn 4: Fine-tuning PhoBERT + Weighted Loss" data-shape="rectangle">
+  <rect x="100.76200000000003" y="1065.0829999999999" width="337.6089999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="1083.533" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Giai đoạn 4: Fine-tuning PhoBERT + Weighted Loss</text>
+</g>
+<g class="node" data-id="G" data-label="Hậu xử lý: Softmax + Threshold Tuning trên Validation (Ngưỡng 0.49)" data-shape="rectangle">
+  <rect x="52.96750000000006" y="1149.983" width="433.19799999999987" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="1168.433" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Hậu xử lý: Softmax + Threshold Tuning trên Validation (Ngưỡng 0.49)</text>
+</g>
+<g class="node" data-id="H" data-label="Nghiệm thu độc lập tập Test (Acc 92.26%, Macro-F1 80.85%, Lớp 1: 89/167)" data-shape="rectangle">
+  <rect x="42.22300000000004" y="1234.883" width="454.6869999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="1253.333" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Nghiệm thu độc lập tập Test (Acc 92.26%, Macro-F1 80.85%, Lớp 1: 89/167)</text>
+</g>
+<g class="node" data-id="I" data-label="Error Analysis &amp; Triển khai Demo (predict.py + Gradio UI)" data-shape="rectangle">
+  <rect x="83.71900000000008" y="1319.7830000000001" width="371.6949999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="269.5665" y="1338.2330000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Error Analysis &amp; Triển khai Demo (predict.py + Gradio UI)</text>
+</g>
+</svg>

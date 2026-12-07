@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2447.296 311.6" width="2447.296" height="311.6" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="D1" data-to="P1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="227.18599999999998,155.8 275.186,155.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P1" data-to="S1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="615.7589999999999,155.8 663.7589999999999,155.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="S1" data-to="S1a" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="828.262,155.8 852.262,155.8 852.262,90.9 959.1099999999999,90.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="S1" data-to="S1b" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="828.262,155.8 852.262,155.8 852.262,155.8 959.1099999999999,155.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="S1" data-to="S1c" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="828.262,155.8 852.262,155.8 852.262,220.70000000000005 876.262,220.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="S1a" data-to="V1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1079.606,90.9 1102.8649999999998,90.9 1102.8649999999998,155.8 1114.8649999999998,155.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="S1b" data-to="V1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1078.1239999999998,155.8 1102.8649999999998,155.8 1102.8649999999998,155.8 1114.8649999999998,155.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="S1c" data-to="V1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1090.8649999999998,220.70000000000005 1102.8649999999998,220.70000000000005 1102.8649999999998,155.8 1114.8649999999998,155.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="V1" data-to="IMB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1492.4879999999998,155.8 1540.4879999999998,155.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="IMB" data-to="M1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1735.3719999999998,155.8 1759.3719999999998,155.8 1759.3719999999998,58.45 1915.5579999999995,58.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="IMB" data-to="M2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1735.3719999999998,155.8 1759.3719999999998,155.8 1759.3719999999998,123.35000000000001 1783.3719999999998,123.35000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="IMB" data-to="M3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1735.3719999999998,155.8 1759.3719999999998,155.8 1759.3719999999998,188.25 1813.7529999999997,188.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="IMB" data-to="M4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1735.3719999999998,155.8 1759.3719999999998,155.8 1759.3719999999998,253.15000000000003 1953.3489999999997,253.15000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="M1" data-to="EV" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2120.5279999999993,58.45 2132.528,58.45 2132.528,155.8 2144.528,155.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="M2" data-to="EV" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2096.528,123.35000000000001 2132.528,123.35000000000001 2132.528,155.8 2144.528,155.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="M3" data-to="EV" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2096.528,188.25 2132.528,188.25 2132.528,155.8 2144.528,155.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="M4" data-to="EV" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2120.528,253.15000000000003 2132.528,253.15000000000003 2132.528,155.8 2144.528,155.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="D1" data-label="Văn bản thô (Train / Test)" data-shape="rectangle">
+  <rect x="40" y="137.35000000000002" width="187.18599999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="133.593" y="155.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Văn bản thô (Train / Test)</text>
+</g>
+<g class="node" data-id="P1" data-label="Chuẩn hóa clean_text (Regex teencode, lowercase)" data-shape="rectangle">
+  <rect x="275.186" y="137.35000000000002" width="340.5729999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="445.47249999999997" y="155.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Chuẩn hóa clean_text (Regex teencode, lowercase)</text>
+</g>
+<g class="node" data-id="S1" data-label="Tách từ tiếng Việt" data-shape="diamond">
+  <polygon points="746.0104999999999,73.54850000000002 828.2619999999998,155.8 746.0104999999999,238.0515 663.7589999999999,155.8" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="746.0104999999999" y="155.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Tách từ tiếng Việt</text>
+</g>
+<g class="node" data-id="S1a" data-label="Không tách từ" data-shape="rectangle">
+  <rect x="959.1099999999999" y="72.45" width="120.49600000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1019.358" y="90.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Không tách từ</text>
+</g>
+<g class="node" data-id="S1b" data-label="Underthesea" data-shape="rectangle">
+  <rect x="959.1099999999999" y="137.35000000000002" width="119.01400000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1018.617" y="155.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Underthesea</text>
+</g>
+<g class="node" data-id="S1c" data-label="VnCoreNLP (RDRSegmenter)" data-shape="rectangle">
+  <rect x="876.262" y="202.25000000000003" width="214.60299999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="983.5635" y="220.70000000000005" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">VnCoreNLP (RDRSegmenter)</text>
+</g>
+<g class="node" data-id="V1" data-label="TF-IDF Vectorizer (ngram 1-2, max 5000) - Chỉ fit trên Train" data-shape="rectangle">
+  <rect x="1114.8649999999998" y="137.35000000000002" width="377.6229999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1303.6764999999996" y="155.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">TF-IDF Vectorizer (ngram 1-2, max 5000) - Chỉ fit trên Train</text>
+</g>
+<g class="node" data-id="IMB" data-label="Xử lý Mất cân bằng lớp" data-shape="diamond">
+  <polygon points="1637.9299999999998,58.35800000000002 1735.3719999999998,155.8 1637.9299999999998,253.24200000000002 1540.4879999999998,155.8" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1637.9299999999998" y="155.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Xử lý Mất cân bằng lớp</text>
+</g>
+<g class="node" data-id="M1" data-label="LinearSVC thuần (Baseline)" data-shape="rectangle">
+  <rect x="1915.5579999999995" y="40" width="204.96999999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2018.0429999999994" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">LinearSVC thuần (Baseline)</text>
+</g>
+<g class="node" data-id="M2" data-label="LinearSVC / LogReg (class_weight=balanced)" data-shape="rectangle">
+  <rect x="1783.3719999999998" y="104.9" width="313.15599999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1939.9499999999998" y="123.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">LinearSVC / LogReg (class_weight=balanced)</text>
+</g>
+<g class="node" data-id="M3" data-label="RandomOverSampler (ROS) + LinearSVC" data-shape="rectangle">
+  <rect x="1813.7529999999997" y="169.8" width="282.775" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1955.1404999999997" y="188.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">RandomOverSampler (ROS) + LinearSVC</text>
+</g>
+<g class="node" data-id="M4" data-label="SMOTE + LinearSVC" data-shape="rectangle">
+  <rect x="1953.3489999999997" y="234.70000000000002" width="167.17899999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2036.9384999999997" y="253.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">SMOTE + LinearSVC</text>
+</g>
+<g class="node" data-id="EV" data-label="Đánh giá: Confusion Matrix &amp; Macro-F1" data-shape="rectangle">
+  <rect x="2144.528" y="137.35000000000002" width="262.76800000000003" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2275.912" y="155.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Đánh giá: Confusion Matrix &amp; Macro-F1</text>
+</g>
+</svg>
