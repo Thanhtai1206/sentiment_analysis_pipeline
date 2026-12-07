@@ -18,6 +18,8 @@ Dự án giải quyết bài toán **Phân loại cảm xúc văn bản tiếng 
 ```text
 ML_Mr Phuoc/
 │
+├── 📂 01_Bao_Cao_Final/                      # Báo cáo cuối kỳ (PDF/Word) & Slide thuyết trình (PPTX)
+│
 ├── 📂 02_Qua_Trinh/                          # Minh chứng tiến trình nghiên cứu qua 4 giai đoạn
 │   ├── 1_Notebooks/ & 1_Result/              # Giai đoạn 1: EDA & Baseline ML (TF-IDF + LinearSVC)
 │   ├── 2_Notebooks/ & 2_Result/              # Giai đoạn 2: Imbalanced Data (Class Weight/ROS/SMOTE) & Tách từ (Underthesea/VnCoreNLP)
@@ -34,7 +36,11 @@ ML_Mr Phuoc/
 │   └── demo/
 │       └── demo.ipynb                        # Giao diện tương tác trực quan Gradio UI
 │
-├── 📂 04_Results/                            # Kết quả nghiệm thu chính thức trên tập Test
+├── 📂 04_Results/                            # Kết quả nghiệm thu chính thức & Sơ đồ kiến trúc
+│   ├── Diagram/
+│   │   ├── overview.svg                      # Sơ đồ tổng thể lộ trình nghiên cứu
+│   │   ├── classic_model.svg                 # Sơ đồ nhánh Machine Learning truyền thống
+│   │   └── phobert_model.svg                 # Sơ đồ quy trình Fine-tuning & Đánh giá PhoBERT
 │   ├── final_metrics.csv                     # Bảng chỉ số Precision, Recall, F1-Score chính thức
 │   ├── phobert_confusion_matrix.png          # Ma trận nhầm lẫn tối hậu (Ngưỡng = 0.49)
 │   ├── loss_curves.png                       # Biểu đồ đường cong Loss
